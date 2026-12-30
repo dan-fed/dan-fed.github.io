@@ -38,6 +38,30 @@
     </article>
 
     <article class="paper">
+      <h3>End-Cut Preference in Regression Trees and Change-Point Tests: Mechanism and Correction</h3>
+      <p class="paper-links"><a href="end-cut/end-cut.pdf">PDF</a></p>
+      <details class="abstract">
+        <summary>Abstract</summary>
+        <p>
+          Tests for a change point (structural break) and the regression tree algorithm (CART) divide a sample
+          into two parts by maximizing a contrast between them over all possible divisions. Under the null of
+          no break the maximum diverges and the maximizer concentrates near the ends of the sample, a
+          phenomenon known as the end-cut preference. For structural break testing this means that fixed
+          critical values cannot be used and small breaks are hard to date; for trees it produces unbalanced
+          nodes, which slow down convergence. The cause of this behavior is correlation: the values of the
+          statistic are nearly uncorrelated near the ends of the sample and highly correlated near the middle,
+          so the ends offer many more effectively distinct candidates and are more likely to host the
+          maximizer. As a result, the maximum over a region receives an additive boost that is larger near the
+          ends. The paper proposes an additive penalty that offsets this boost and makes the distribution of
+          the maximizer under the null close to uniform. The penalized maximum has a nondegenerate limiting
+          distribution, so testing with fixed critical values is possible without trimming the sample or
+          tuning parameters. The penalized test has good power against breaks anywhere in the sample, and in
+          trees the penalty restores polynomial rates of uniform convergence.
+        </p>
+      </details>
+    </article>
+
+    <article class="paper">
       <h3>Partially Identified Rankings from Pairwise Interactions</h3>
       <p class="coauthors">with Federico Crippa</p>
       <p class="paper-links"><a href="https://arxiv.org/abs/2410.18272">arXiv</a></p>
@@ -45,17 +69,18 @@
         <summary>Abstract</summary>
         <p>
           This paper considers the problem of ranking objects based on their latent merits using data from
-          pairwise interactions. We allow for incomplete observation of these interactions and study what
-          can be inferred about rankings in such settings. First, we show that identification of the ranking
-          depends on a trade-off between the tournament graph and the interaction function: in parametric
-          models, such as the Bradley-Terry-Luce, rankings are point identified even with sparse graphs,
-          whereas nonparametric models require dense graphs. Second, moving beyond point identification, we
-          characterize the identified set in the nonparametric model under any tournament structure and
+          pairwise interactions. We allow for incomplete observation of these interactions and study what can
+          be inferred about rankings in such settings. First, we show that identification of the ranking
+          depends on a tradeoff between the tournament graph and the link function: in parametric models, such
+          as the Bradley-Terry-Luce, rankings are point identified even with sparse graphs, whereas
+          nonparametric link models require dense graphs. Second, moving beyond point identification, we
+          characterize the identified set in the nonparametric link model under any tournament structure and
           represent it through moment inequalities. Finally, we propose a likelihood-based statistic to test
-          whether a ranking belongs to the identified set. We study two testing procedures: one is
-          finite-sample valid but computationally intensive; the other is easy to implement and valid
-          asymptotically. We illustrate our results using Brazilian employer-employee data to study how
-          workers rank firms when moving across jobs.
+          whether a ranking belongs to the identified set. We study two testing procedures: one is finite
+          sample valid but computationally intensive; the other is easy to implement and pointwise
+          asymptotically valid. We illustrate our results using Brazilian employer-employee data and reject
+          the hypothesis that the PageRank firm ordering constructed from job-to-job transitions belongs to
+          the identified set.
         </p>
       </details>
     </article>
